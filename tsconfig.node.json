@@ -2,7 +2,9 @@
   "compilerOptions": {
     "composite": true,
     "target": "ES2022",
-    "lib": ["ES2022"],
+    "lib": [
+      "ES2022"
+    ],
     "module": "ESNext",
     "skipLibCheck": true,
 
@@ -23,9 +25,18 @@
     /* Paths */
     "baseUrl": ".",
     "paths": {
-      "@electron/*": ["electron/*"],
-      "@shared/*": ["shared/*"]
+      "@electron/*": [
+        "electron/*"
+      ],
+      "@shared/*": [
+        "shared/*"
+      ]
     }
   },
-  "include": ["electron", "shared", "shared/**/*.json", "vite.config.ts"]
+  "include": [
+    "electron",
+    "shared",
+    "shared/**/*.json",
+    "vite.config.ts"
+  ]
 }
